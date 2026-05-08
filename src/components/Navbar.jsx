@@ -24,7 +24,7 @@ const Navbar = () => {
     <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white shadow-md py-4' : 'bg-transparent py-6'}`}>
       <div className="container mx-auto px-6 flex justify-between items-center">
         <a href="#home" className={`text-2xl font-display font-bold ${isScrolled ? 'text-primary' : 'text-white'}`}>
-          KR.
+          SBT.
         </a>
         
         {/* Desktop Nav */}

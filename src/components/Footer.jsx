@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="bg-secondary text-white py-12 border-t border-white/5">
       <div className="container mx-auto px-6 text-center">
         <div className="text-2xl font-display font-bold text-primary mb-4">
-          KR.
+          SBT.
         </div>
         <p className="text-white/60 mb-8 max-w-md mx-auto">
           Crafting premium digital experiences with modern tech and aesthetic precision.
@@ -17,7 +17,7 @@ const Footer = () => {
         </div>
         <div className="w-full h-px bg-white/10 mb-8" />
         <p className="text-white/40 text-sm">
-          © {new Date().getFullYear()} Karunya Reddy. All rights reserved. Built with React & Tailwind.
+          © {new Date().getFullYear()} Satya Bhargavi Talatam. All rights reserved. Built with React & Tailwind.
         </p>
       </div>
     </footer>

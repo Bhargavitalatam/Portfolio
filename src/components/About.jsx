@@ -17,7 +17,7 @@ const About = () => {
               <div className="absolute -inset-4 bg-primary/20 rounded-2xl blur-xl" />
               <img 
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop" 
-                alt="Karunya Reddy" 
+                alt="Satya Bhargavi Talatam" 
                 className="relative rounded-2xl shadow-2xl w-full max-w-md mx-auto"
               />
             </div>

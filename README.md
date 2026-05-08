@@ -1,4 +1,4 @@
-# Personal Portfolio Website
+# Personal Portfolio Website - Satya Bhargavi Talatam
 
 A fully responsive, animated personal portfolio website built with React, Vite, Tailwind CSS, and Framer Motion.
 
@@ -38,9 +38,11 @@ A fully responsive, animated personal portfolio website built with React, Vite, 
 
 ## Deployment
 
-This project is ready to be deployed on **Vercel** or **Netlify**.
+This project is deployed on **Vercel**.
 
-1. Push your code to a public GitHub repository.
+🚀 **Live Site**: [https://portfolio-cj99mw8fk-satya-bhargavi-talatams-projects.vercel.app/](https://portfolio-cj99mw8fk-satya-bhargavi-talatams-projects.vercel.app/)
+
+## License
 2. Connect your repository to Vercel/Netlify.
 3. The platform will automatically detect the Vite build settings.
 4. Your site will be live!

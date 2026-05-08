@@ -50,7 +50,7 @@ const Contact = () => {
                   {['github', 'linkedin', 'twitter'].map(social => (
                     <a 
                       key={social} 
-                      href={`https://${social}.com/karunya`} 
+                      href={`https://${social}.com/Bhargavitalatam`} 
                       className="bg-secondary text-white p-3 rounded-full hover:bg-primary transition-all transform hover:-translate-y-1"
                     >
                       <span className="sr-only">{social}</span>

@@ -25,7 +25,7 @@ const Hero = () => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            I'm <span className="text-primary">Karunya Reddy</span>
+            I'm <span className="text-primary">Satya Bhargavi Talatam</span>
           </motion.h1>
           <motion.p 
             className="text-xl md:text-2xl text-white/80 mb-8 max-w-2xl mx-auto"
